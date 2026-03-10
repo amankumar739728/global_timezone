@@ -1,0 +1,19 @@
+{
+  "name": "world-clock-currency-app",
+  "version": "1.0.0",
+  "description": "Full-stack application for world clock and currency conversion",
+  "scripts": {
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install",
+    "server": "cd server && npm start",
+    "client": "cd client && npm start",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start"
+  },
+  "keywords": ["world-clock", "currency-converter", "timezone", "exchange-rates"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
